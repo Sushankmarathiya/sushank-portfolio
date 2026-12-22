@@ -194,41 +194,58 @@ export function ProjectsSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.5, delay: 0.12 }}
+            className={repos.length % 2 === 0 ? 'lg:col-span-2' : ''}
           >
             <TiltCard
               glowColor="blue"
               className="flex h-full flex-col justify-between rounded-3xl border border-[#F5F0E6]/15 bg-gradient-to-br from-[#142B45] to-[#0D1D30] p-8 sm:p-10"
             >
-              <div>
-                <div className="flex items-center justify-between gap-3">
-                  <span className="font-mono text-xs tracking-[0.16em] text-[#FF765E] uppercase">
-                    GitHub Profile
-                  </span>
-                  <span className="flex h-10 w-10 items-center justify-center rounded-full border border-[#F5F0E6]/20 bg-[#0D1D30] text-[#F5F0E6]">
-                    <GitHubIcon className="h-5 w-5" />
-                  </span>
+              <div
+                className={
+                  repos.length % 2 === 0
+                    ? 'flex h-full flex-col justify-between gap-8 lg:flex-row lg:items-center'
+                    : 'flex h-full flex-col justify-between'
+                }
+              >
+                <div className={repos.length % 2 === 0 ? 'max-w-2xl' : ''}>
+                  <div className="flex items-center justify-between gap-3">
+                    <span className="font-mono text-xs tracking-[0.16em] text-[#FF765E] uppercase">
+                      GitHub Profile
+                    </span>
+                    {repos.length % 2 !== 0 && (
+                      <span className="flex h-10 w-10 items-center justify-center rounded-full border border-[#F5F0E6]/20 bg-[#0D1D30] text-[#F5F0E6]">
+                        <GitHubIcon className="h-5 w-5" />
+                      </span>
+                    )}
+                  </div>
+
+                  <h3 className="mt-6 font-display text-2xl font-bold tracking-tight text-[#FFFFFF] sm:text-3xl">
+                    @{GITHUB_USERNAME}
+                  </h3>
+                  <p className="mt-3 text-sm leading-relaxed text-[#EAE3D7]/80 sm:text-base">
+                    Explore all repositories, code commits, experiments, and upcoming full stack &
+                    AI/ML builds directly on my GitHub profile.
+                  </p>
                 </div>
 
-                <h3 className="mt-6 font-display text-2xl font-bold tracking-tight text-[#FFFFFF] sm:text-3xl">
-                  @{GITHUB_USERNAME}
-                </h3>
-                <p className="mt-3 text-sm leading-relaxed text-[#EAE3D7]/80 sm:text-base">
-                  Explore all repositories, code commits, experiments, and upcoming full stack &
-                  AI/ML builds directly on my GitHub profile.
-                </p>
-              </div>
-
-              <div className="mt-8 flex flex-wrap items-center gap-3 border-t border-[#F5F0E6]/12 pt-6">
-                <a
-                  href={GITHUB_PROFILE_URL}
-                  target="_blank"
-                  rel="noreferrer noopener"
-                  className="inline-flex items-center gap-2.5 rounded-full bg-[#FF765E] px-6 py-3 text-xs font-semibold text-[#0D1D30] transition-colors hover:bg-[#ff6246]"
+                <div
+                  className={
+                    repos.length % 2 === 0
+                      ? 'flex shrink-0 flex-wrap items-center gap-3'
+                      : 'mt-8 flex flex-wrap items-center gap-3 border-t border-[#F5F0E6]/12 pt-6'
+                  }
                 >
-                  <GitHubIcon className="h-4 w-4" />
-                  <span>Open GitHub Profile</span>
-                  <ArrowUpRight className="h-3.5 w-3.5" />
-                </a>
+                  <a
+                    href={GITHUB_PROFILE_URL}
+                    target="_blank"
+                    rel="noreferrer noopener"
+                    className="inline-flex items-center gap-2.5 rounded-full bg-[#FF765E] px-6 py-3 text-xs font-semibold text-[#0D1D30] transition-colors hover:bg-[#ff6246]"
+                  >
+                    <GitHubIcon className="h-4 w-4" />
+                    <span>Open GitHub Profile</span>
+                    <ArrowUpRight className="h-3.5 w-3.5" />
+                  </a>
+                </div>
               </div>
             </TiltCard>
           </motion.div>

@@ -20,12 +20,38 @@ export const GITHUB_PROFILE_URL = 'https://github.com/Sushankmarathiya'
  */
 export const GITHUB_REPOS_SEED: GitHubRepoItem[] = [
   {
+    id: 1506897875,
+    name: 'Enterprise-AI-Knowledge-Assistant',
+    description:
+      'NEXUS AI — Multi-tenant Enterprise Knowledge Intelligence Platform built with FastAPI, React, TypeScript, PostgreSQL (RLS), Qdrant, Redis, Hybrid RAG (Ollama/OpenAI), and tool-calling AI Agents.',
+    html_url: 'https://github.com/Sushankmarathiya/Enterprise-AI-Knowledge-Assistant',
+    homepage: null,
+    language: 'Python',
+    topics: ['python', 'fastapi', 'react', 'postgresql', 'qdrant', 'redis', 'docker'],
+    stargazers_count: 0,
+    forks_count: 0,
+    pushed_at: '2026-12-22T09:41:11Z',
+  },
+  {
+    id: 1490940590,
+    name: 'Automated-Weather-Data-Engineering-Platform',
+    description:
+      'DATAFLOW — End-to-end Medallion Lakehouse (Bronze → Silver → Gold) weather intelligence platform across 238 Indian cities using Python, Open-Meteo API, AWS S3, PostgreSQL, Alembic, Apache Airflow, dbt Core, Docker, and Streamlit.',
+    html_url: 'https://github.com/Sushankmarathiya/Automated-Weather-Data-Engineering-Platform',
+    homepage: null,
+    language: 'Python',
+    topics: ['python', 'apache-airflow', 'dbt-core', 'postgresql', 'aws-s3', 'docker', 'streamlit'],
+    stargazers_count: 0,
+    forks_count: 0,
+    pushed_at: '2026-12-17T07:36:23Z',
+  },
+  {
     id: 1485822401,
     name: 'CINEVERSE',
     description:
       'CINEVERSE — AI-powered movie & TV discovery platform built with React, TypeScript, Tailwind CSS, Framer Motion, and Recharts, featuring hybrid AI recommendations, natural-language search, mood discovery, and Taste DNA analytics.',
     html_url: 'https://github.com/Sushankmarathiya/CINEVERSE',
-    homepage: null,
+    homepage: 'https://cineverse-beta-ruddy.vercel.app',
     language: 'TypeScript',
     topics: ['react', 'typescript', 'vite', 'tailwindcss', 'framer-motion', 'recharts'],
     stargazers_count: 0,
@@ -38,23 +64,23 @@ export const GITHUB_REPOS_SEED: GitHubRepoItem[] = [
     description:
       'Maya Infracore — Full-stack real estate platform with multi-criteria property search, mobile OTP auth, mortgage EMI calculator, live Socket.io chat, and multi-role admin audit trail.',
     html_url: 'https://github.com/Sushankmarathiya/mayainfracore',
-    homepage: null,
+    homepage: 'https://mayainfracore.vercel.app',
     language: 'JavaScript',
     topics: ['react', 'nodejs', 'express', 'mongodb', 'socketio', 'jwt'],
     stargazers_count: 0,
     forks_count: 0,
-    pushed_at: '2026-12-05T18:12:41Z',
+    pushed_at: '2026-12-08T18:44:46Z',
   },
   {
     id: 1481242256,
     name: 'sushank-portfolio',
     description: 'Personal Animated Developer Portfolio',
     html_url: 'https://github.com/Sushankmarathiya/sushank-portfolio',
-    homepage: null,
+    homepage: 'https://sushank-portfolio-delta.vercel.app',
     language: 'TypeScript',
     topics: ['react', 'vite', 'tailwindcss', 'framer-motion', 'threejs'],
     stargazers_count: 0,
     forks_count: 0,
-    pushed_at: '2026-12-02T20:06:46Z',
+    pushed_at: '2026-12-08T16:38:54Z',
   },
 ]
