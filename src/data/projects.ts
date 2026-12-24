@@ -20,6 +20,19 @@ export const GITHUB_PROFILE_URL = 'https://github.com/Sushankmarathiya'
  */
 export const GITHUB_REPOS_SEED: GitHubRepoItem[] = [
   {
+    id: 1509720273,
+    name: 'Financial-Fraud-Detection-System',
+    description:
+      'Explainable FinTech ML platform scoring credit card transactions with Random Forest, XGBoost, and SHAP TreeExplainer, persisted in PostgreSQL via FastAPI + Alembic with a Streamlit + Plotly monitoring dashboard.',
+    html_url: 'https://github.com/Sushankmarathiya/Financial-Fraud-Detection-System',
+    homepage: null,
+    language: 'Python',
+    topics: ['python', 'scikit-learn', 'xgboost', 'shap', 'fastapi', 'postgresql', 'streamlit'],
+    stargazers_count: 0,
+    forks_count: 0,
+    pushed_at: '2026-12-24T06:41:09Z',
+  },
+  {
     id: 1506897875,
     name: 'Enterprise-AI-Knowledge-Assistant',
     description:
